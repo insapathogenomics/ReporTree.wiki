@@ -1,4 +1,4 @@
-## Implementation
+## ReporTree modular organization
 
 ReporTree is implemented in python 3.6 and comprises four modules available in standalone mode that are orchestrated by _reportree.py_:
 - _partitioning_grapetree.py_ (only run when an allele matrix is provided)   
