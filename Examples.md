@@ -9,7 +9,7 @@ _Example using the INSA sequence dataset (“Nov2021-current”) collected from 
 NOTE: All input and output data used/generated in this example are available at [_examples/SARS-CoV-2/_](https://github.com/insapathogenomics/ReporTree/examples/SARS-CoV-2).
 
 
-#### 1) Generation of an overview report with the **number of sequences, temporal** (first_seq_date,last_seq_date,timespan_days) and **geographic** (Health Region, division and location) **distribution**, and **national weekly relative frequencies** (representative sampling) **for each Pango lineage and Nextstrain Clade**:
+**1) Generation of an overview report with the number of sequences, temporal (first_seq_date,last_seq_date,timespan_days) and geographic (Health Region, division and location) distribution, and national weekly relative frequencies (representative sampling) for each Pango lineage and Nextstrain Clade**:
 
 ```bash
 python  reportree.py  -m nextstrain_ncov_PT_INSA_since_Nov2021_release_2022-02-22.tsv --columns_summary_report n_strain,first_seq_date,last_seq_date,timespan_days,n_Health_region,Health_region,division,n_division,n_location,lineage,clade_membership --metadata2report lineage,clade_membership,Health_region -f 'country == Portugal;Representative_sampling == Weekly' --frequency-matrix 'lineage,iso_week;clade_membership,iso_week' --count-matrix 'lineage,iso_week;clade_membership,iso_week' -out ReporTree_ncov_PT_lineage_clade_overview
@@ -30,7 +30,7 @@ _Example of output of the Nextstrain clade frequency per iso_week:_
 </p>
 
 
-#### 2) Generation of reports on Pango **lineage/Nextstrain Clade weekly relative frequencies (and absolute sequence counts) at Regional level (representative sampling) for the last five ISO weeks** (2022-W02 to 2022-W06):   
+**2) Generation of reports on Pango lineage/Nextstrain Clade weekly relative frequencies (and absolute sequence counts) at Regional level (representative sampling) for the last five ISO weeks (2022-W02 to 2022-W06):**      
  _NOTE: ‘iso_week’ is automatically inferred from the ‘date’ column_
 
 ```bash
@@ -44,7 +44,7 @@ _Example of output of the lineage frequency per iso_week at regional level:_
 </p>
 
 
-#### 3) Identification of **genetic clusters at user-specified clustering methods and SNP thresholds and their characterization according to any epidemiologically/biologically relevant indicators included in metadata** (such as timespan, vaccination status, geography or number of S1 mutations):
+**3) Identification of genetic clusters at user-specified clustering methods and SNP thresholds and their characterization according to any epidemiologically/biologically relevant indicators included in metadata (such as timespan, vaccination status, geography or number of S1 mutations):**   
 
 ```bash
 python reportree.py -m nextstrain_ncov_PT_INSA_since_Nov2021_release_2022-02-22.tsv -t nextstrain_ncov_PT_INSA_since_Nov2021_release_2022-02-22.nwk --columns_summary_report n_strain,lineage,clade_membership,first_seq_date,last_seq_date,timespan_days,n_Health_region,Health_region,S1_mutations --metadata2report S1_mutations --method-threshold root_dist-25-69,avg_clade-1,max_clade-2 -out ReporTree_ncov_PT_get_clusters
