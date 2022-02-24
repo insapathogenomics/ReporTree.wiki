@@ -64,7 +64,7 @@ Users can further interactively visualize and explore the ReporTree derived clus
 </p>
 
 
-### Outbreak detection - bacterial foodborne pathogen (e.g. _Listeria monocytogenes_)
+## Outbreak detection - bacterial foodborne pathogen (e.g. _Listeria monocytogenes_)
 
 ReporTree can facilitate the routine surveillance and outbreak investigation of bacterial pathogens, such as foodborne pathogens. Below, we provide a simple example of the usage of ReporTree to rapidly identify and characterize potential Listeriosis outbreaks. With a single command, ReporTree builds a MST from cgMLST data and **automatically extracts genetic clusters at three high resolution levels (<5, <8, <15 allelic differences)**, and provides comprehensive reports about the sample collection (e.g., ST sequence count/frequency per year, etc).  
 
