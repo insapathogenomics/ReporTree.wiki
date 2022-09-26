@@ -9,14 +9,19 @@
 
 
 _ReporTree can help you to:_      
-- obtain **genetic clusters at any threshold level(s)** of a tree, SNP or cg/wgMLST allele matrix, sequence alignment, or distance matrix
+- obtain **genetic clusters at any threshold level(s)** of a tree, SNP or cg/wgMLST allele matrix, VCF files, sequence alignment, or distance matrix
 - obtain **summary reports with the statistics/trends** (e.g., timespan, location, cluster/group composition, age distribution etc.) for the derived genetic clusters or for any other provided grouping variable (e.g., clade, lineage, ST, vaccination status, etc.)
 - obtain **count/frequency matrices** for the derived genetic clusters or for any other provided grouping variable
 - identify **regions of cluster stability** (i.e., threshold ranges in which cluster composition is similar), a key step for nomenclature design
 
+
 In summary, ReporTree facilitates and accelerates the production of surveillance-oriented reports, thus contributing to a sustainable and efficient public health genomics-informed pathogen surveillance.
 
-_NEW RELEASES:_   
-_2022.04.24 - NEWS!! ReporTree can determine genetic clusters with a hierarchical clustering approach. Besides the allele matrix and the newick tree, now ReporTree also accepts SNP matrices, sequence alignments and previously computed pairwise distance matrices!_
-
 _Note: this tool relies on the usage of programs/modules of other developers. DO NOT FORGET TO ALSO CITE THEM!_
+
+## News!
+
+#### 2022.09.21 - ReporTree v1.0.0
+This is the first release of ReporTree. For those who have already been using this tool, we warn you that ReporTree has suffered a major update in the last few days and we highlight the:     
+- _Change in the bahavior of the '-thr' argument_  
+Until now, this was a threshold with an "exclusive" behavior, i.e., when specifying '-thr 7', samples at a distance < 7 would correspond to the same cluster. In the new version, the behavior of the this argument has been harmonized for all clustering options of ReporTree pipeline, and now this threshold presents an "inclusive" behavior in all of them, i.e. samples at a distance **<= 7** correspond to the same cluster.
